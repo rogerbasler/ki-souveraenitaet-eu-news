@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KI und Souveränität: EU-Nachrichten (letzte 7 Tage)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background-color: #FFFFFF;
+            color: #0A0A0A;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0B3D91 0%, #1a5bb8 100%);
+            color: #FFFFFF;
+            padding: 3rem 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .news-card {
+            background: #FFFFFF;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .news-card:hover {
+            box-shadow: 0 8px 24px rgba(11, 61, 145, 0.15);
+            border-color: #0B3D91;
+            transform: translateY(-2px);
+        }
+
+        .news-card h2 {
+            color: #0B3D91;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .meta {
+            color: #6b7280;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .meta strong {
+            color: #0A0A0A;
+        }
+
+        .summary {
+            font-size: 1.05rem;
+            margin-bottom: 1.5rem;
+            color: #374151;
+            line-height: 1.7;
+        }
+
+        .key-insights {
+            background: #f9fafb;
+            border-left: 4px solid #0B3D91;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 4px;
+        }
+
+        .key-insights h3 {
+            color: #0B3D91;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .key-insights ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .key-insights li {
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            position: relative;
+            color: #374151;
+        }
+
+        .key-insights li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #0B3D91;
+            font-weight: bold;
+        }
+
+        .infographic {
+            margin: 2rem 0;
+            text-align: center;
+        }
+
+        .infographic img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .source-link {
+            display: inline-block;
+            background: #0B3D91;
+            color: #FFFFFF;
+            padding: 0.75rem 2rem;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(11, 61, 145, 0.2);
+        }
+
+        .source-link:hover {
+            background: #1a5bb8;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 8px rgba(11, 61, 145, 0.3);
+        }
+
+        footer {
+            background: #0A0A0A;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 2rem 1.5rem;
+            margin-top: 3rem;
+        }
+
+        footer p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            .container {
+                padding: 2rem 1rem;
+            }
+
+            .news-card {
+                padding: 1.5rem;
+                margin-bottom: 2rem;
+            }
+
+            .news-card h2 {
+                font-size: 1.4rem;
+            }
+
+            .summary {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 2rem 1rem;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .news-card {
+                padding: 1.25rem;
+            }
+
+            .news-card h2 {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>KI und Souveränität: EU-Nachrichten (letzte 7 Tage)</h1>
+        <p>Aktuelle Entwicklungen zu digitaler Souveränität und Künstlicher Intelligenz in Europa</p>
+    </header>
+
+    <div class="container">
+        <!-- Artikel 1 -->
+        <article class="news-card">
+            <h2>„Digitale Kolonie"? Wie Europa souverän werden kann</h2>
+            <div class="meta">
+                <strong>Datum:</strong> 13.02.2026 | <strong>Quelle:</strong> Handelsblatt | <strong>Autorin:</strong> Laura Thalmeyer
+            </div>
+            <div class="summary">
+                Auf der 10. Münchner Europakonferenz diskutierten Wirtschaftsministerin Katherina Reiche, Bitkom-Präsident Ralf Wintergerst und Schwarz-Group-CEO Gerd Chrzanowski über Europas digitale Souveränität. Die EU plant Investitionen in 19 KI-Factories, um Rechenkapazitäten für über 7.000 europäische KI-Start-ups bereitzustellen. EU-Vizepräsidentin Henna Virkkunen bezeichnete KI als "geopolitischen Gamechanger" für die Sicherheit Europas. Wirtschaftsministerin Reiche warnte vor Abhängigkeiten von US-Technologien und forderte, dass Europa von "Mietern" zu "Eigentümern" digitaler Infrastruktur werden müsse. Die Schwarz-Gruppe investiert seit 2017 in eigene Cloud-Infrastruktur.
+            </div>
+            <div class="key-insights">
+                <h3>Wichtige Erkenntnisse:</h3>
+                <ul>
+                    <li>EU investiert in 19 KI-Factories, um europäischen KI-Start-ups Zugang zu Rechenkapazitäten zu verschaffen</li>
+                    <li>KI wird als "geopolitischer Gamechanger" für die Sicherheit Europas betrachtet</li>
+                    <li>Europa hat über 7.000 KI-Start-ups, denen jedoch Rechenkapazitäten fehlen</li>
+                </ul>
+            </div>
+            <div class="infographic">
+                <img src="infographic-1.png" alt="Infografik: EU investiert in KI-Souveränität">
+            </div>
+            <a href="https://www.handelsblatt.com/politik/international/technologie-digitale-kolonie-wie-europa-souveraen-werden-kann/100199396.html" class="source-link" target="_blank" rel="noopener">Zum Originalartikel</a>
+        </article>
+
+        <!-- Artikel 2 -->
+        <article class="news-card">
+            <h2>EU-Paket für digitale Souveränität startet im März</h2>
+            <div class="meta">
+                <strong>Datum:</strong> 08.02.2026 | <strong>Quelle:</strong> BornCity | <strong>Autor:</strong> Borncity Redaktion
+            </div>
+            <div class="summary">
+                Die EU-Kommissarin für digitale Technologien, Henna Virkkunen, plant für März 2026 ein umfassendes Gesetzespaket zur digitalen Souveränität. Das Paket konzentriert sich auf drei Kernbereiche: KI mit geplanten "AI Gigafactories", Halbleiterproduktion durch Ergänzung des European Chips Act, und Cloud-Infrastruktur mit einem "Cloud and AI Development Act". Über 80 Prozent der digitalen Produkte in der EU stammen derzeit aus dem Ausland. Die EU will vom reinen Technologie-Konsumenten zum Erzeuger werden und reagiert damit auf geopolitische Spannungen und die Gefahr der "Weaponisierung" von Abhängigkeiten.
+            </div>
+            <div class="key-insights">
+                <h3>Wichtige Erkenntnisse:</h3>
+                <ul>
+                    <li>EU plant für März 2026 umfassendes Gesetzespaket mit drei Säulen: KI, Halbleiter und Cloud-Infrastruktur</li>
+                    <li>Über 80% der digitalen Produkte und Dienste in der EU stammen aus dem Ausland</li>
+                    <li>Geplant sind "AI Gigafactories" - europäische Großrechenzentren für KI-Entwicklung</li>
+                </ul>
+            </div>
+            <div class="infographic">
+                <img src="infographic-2.png" alt="Infografik: EU-Paket - Drei Säulen der Souveränität">
+            </div>
+            <a href="https://borncity.com/news/eu-paket-fuer-digitale-souveraenitaet-startet-im-maerz/" class="source-link" target="_blank" rel="noopener">Zum Originalartikel</a>
+        </article>
+
+        <!-- Artikel 3 -->
+        <article class="news-card">
+            <h2>Kabinett beschließt schlanke KI-Aufsicht in Deutschland</h2>
+            <div class="meta">
+                <strong>Datum:</strong> 11.02.2026 | <strong>Quelle:</strong> Bundesministerium für Digitales und Staatsmodernisierung | <strong>Pressemitteilung:</strong> 07/2026
+            </div>
+            <div class="summary">
+                Das Bundeskabinett beschloss am 11. Februar 2026 das KI-Marktüberwachungs- und Innovationsförderungsgesetz (KI-MIG) zur Umsetzung der europäischen KI-Verordnung in Deutschland. Die Bundesnetzagentur wird als zentrales Koordinierungs- und Kompetenzzentrum fungieren, um KI-Expertise zu bündeln. Das Gesetz setzt auf einen hybriden Ansatz ohne zusätzliche Behörden und nutzt bestehende Strukturen. Bundesdigitalminister Dr. Karsten Wildberger betont die maximal innovationsoffene Umsetzung ohne zusätzliche nationale Vorgaben. Die Bundesnetzagentur erhält einen KI-Service Desk für KMU und Start-ups sowie ein Reallabor für innovative KI-Anwendungen.
+            </div>
+            <div class="key-insights">
+                <h3>Wichtige Erkenntnisse:</h3>
+                <ul>
+                    <li>Deutschland setzt EU-KI-Verordnung ohne zusätzliche nationale Vorgaben um - maximal innovationsoffen</li>
+                    <li>Bundesnetzagentur wird zentrales Koordinierungs- und Kompetenzzentrum für KI-Aufsicht</li>
+                    <li>KI-Service Desk für KMU und Start-ups sowie Reallabor für innovative KI-Anwendungen geplant</li>
+                </ul>
+            </div>
+            <div class="infographic">
+                <img src="infographic-3.png" alt="Infografik: Deutschland - Schlanke KI-Aufsicht">
+            </div>
+            <a href="https://bmds.bund.de/aktuelles/pressemitteilungen/detail/kabinett-beschliesst-schlanke-ki-aufsicht-in-deutschland" class="source-link" target="_blank" rel="noopener">Zum Originalartikel</a>
+        </article>
+    </div>
+
+    <footer>
+        <p>Erstellt: 14.02.2026</p>
+    </footer>
+</body>
+</html>
